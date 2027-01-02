@@ -1,0 +1,53 @@
+[
+  {
+    "startdate": "20270102",
+    "fullstartdate": "202701020800",
+    "enddate": "20270103",
+    "url": "https://www.bing.com/th?id=OHR.BlancMassif_ROW5409096459_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "urlbase": "/th?id=OHR.BlancMassif_ROW5409096459",
+    "copyright": "Mont Blanc massif reflected in Lacs des Chéserys, Chamonix, Haute Savoie, France (© Roberto Moiola/Getty Images)",
+    "copyrightlink": "https://www.bing.com/search?q=mont+blanc+massif+france&form=hpcapt",
+    "title": "Info",
+    "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20270102_BlancMassif%22&FORM=HPQUIZ",
+    "wp": true,
+    "hsh": "574f6632385bcd1373c9c08936c8ec2f",
+    "drk": 1,
+    "top": 1,
+    "bot": 1,
+    "hs": []
+  },
+  {
+    "startdate": "20270101",
+    "fullstartdate": "202701010800",
+    "enddate": "20270102",
+    "url": "https://www.bing.com/th?id=OHR.TreeLions_ROW5332410957_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "urlbase": "/th?id=OHR.TreeLions_ROW5332410957",
+    "copyright": "Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)",
+    "copyrightlink": "https://www.bing.com/search?q=Serengeti+National+Park&form=hpcapt",
+    "title": "Info",
+    "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20270101_TreeLions%22&FORM=HPQUIZ",
+    "wp": true,
+    "hsh": "9a659bb896c5560ae9d052decdb3f371",
+    "drk": 1,
+    "top": 1,
+    "bot": 1,
+    "hs": []
+  },
+  {
+    "startdate": "20261231",
+    "fullstartdate": "202612310800",
+    "enddate": "20270101",
+    "url": "https://www.bing.com/th?id=OHR.LondonNYE_ROW5579559017_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "urlbase": "/th?id=OHR.LondonNYE_ROW5579559017",
+    "copyright": "Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)",
+    "copyrightlink": "https://www.bing.com/search?q=New+Year%27s+Eve&form=hpcapt",
+    "title": "Info",
+    "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261231_LondonNYE%22&FORM=HPQUIZ",
+    "wp": true,
+    "hsh": "9595c53b3ff0a18b75ba487a109db79b",
+    "drk": 1,
+    "top": 1,
+    "bot": 1,
+    "hs": []
+  }
+]
